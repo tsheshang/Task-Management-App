@@ -1,29 +1,21 @@
-📝 To-Do List Application
-Task management system with add/edit/delete features and live time display. Responsive design using HTML, CSS, and JavaScript. GitHub-hosted project.
-🚀 Features
+# 📝 Task Management App
 
-➕ Add tasks
+A simple task management application built with HTML, CSS, and JavaScript.
 
-⏰ Shows task creation time
+## Features
 
-✏️ Edit tasks
+- Add tasks
+- Edit tasks
+- Delete tasks
+- Display task creation time
+- Save tasks using Local Storage
 
-🗑️ Delete tasks
+## Technologies
 
-💾 Saves tasks using Local Storage
+- HTML
+- CSS
+- JavaScript
 
-🛠️ Technologies
+## How to Run
 
-HTML
-
-CSS
-
-JavaScript
-
-▶️ How to Run
-
-Open index.html in your browser.
-
-Add, edit, or delete tasks.
-
-Tasks stay saved even after refresh.
+Open `index.html` in your browser.
